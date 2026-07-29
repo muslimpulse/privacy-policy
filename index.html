@@ -19,27 +19,19 @@
             --bg-color: #f0f4f3;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
             font-family: 'Poppins', 'Hind Siliguri', sans-serif;
             background-color: var(--bg-color);
-            background-image: url('https://www.transparenttextures.com/patterns/islamic-art.png'); /* সূক্ষ্ম প্যাটার্ন */
+            background-image: url('https://www.transparenttextures.com/patterns/islamic-art.png');
             color: var(--text-color);
             line-height: 1.8;
             padding: 20px;
         }
 
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
+        .container { max-width: 800px; margin: 0 auto; }
 
-        /* Header Section */
         .header {
             text-align: center;
             padding: 40px 20px;
@@ -49,24 +41,10 @@
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
         }
 
-        .header i {
-            font-size: 50px;
-            color: var(--gold);
-            margin-bottom: 15px;
-        }
+        .header i { font-size: 50px; color: var(--gold); margin-bottom: 15px; }
+        .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 5px; }
+        .update-date { font-size: 13px; opacity: 0.8; font-weight: normal; }
 
-        .header h1 {
-            font-size: 28px;
-            letter-spacing: 1px;
-            margin-bottom: 5px;
-        }
-
-        .update-date {
-            font-size: 13px;
-            opacity: 0.8;
-        }
-
-        /* Content Card */
         .card {
             background: rgba(255, 255, 255, 0.95);
             padding: 40px;
@@ -75,13 +53,7 @@
             margin-bottom: 30px;
         }
 
-        .lang-switch {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 30px;
-        }
-
+        .lang-switch { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; }
         .lang-badge {
             background: var(--light-green);
             color: var(--primary-green);
@@ -105,75 +77,22 @@
             display: inline-flex;
         }
 
-        p {
-            margin-bottom: 15px;
-            font-size: 15px;
-            text-align: justify;
-        }
+        p { margin-bottom: 15px; font-size: 15px; text-align: justify; }
 
-        ul {
-            list-style: none;
-            margin-bottom: 20px;
-        }
-
-        ul li {
-            position: relative;
-            padding-left: 25px;
-            margin-bottom: 8px;
-        }
-
-        ul li::before {
-            content: "\f00c"; /* Check icon */
-            font-family: "Font Awesome 5 Free";
-            font-weight: 900;
-            position: absolute;
-            left: 0;
-            color: var(--gold);
-        }
-
-        /* Contact Section */
         .contact-box {
             background: linear-gradient(to right, #f9f9f9, #ffffff);
             padding: 25px;
             border-radius: 15px;
             border-left: 5px solid var(--gold);
             margin-top: 40px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
         }
 
-        .contact-box h3 {
-            color: var(--primary-green);
-            margin-bottom: 15px;
-        }
+        .contact-box h3 { color: var(--primary-green); margin-bottom: 15px; }
+        .contact-item { display: flex; align-items: center; gap: 15px; margin-bottom: 10px; font-size: 14px; }
+        .contact-item i { color: var(--primary-green); width: 20px; }
 
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 10px;
-            font-size: 14px;
-        }
-
-        .contact-item i {
-            color: var(--primary-green);
-            width: 20px;
-        }
-
-        hr {
-            border: 0;
-            height: 1px;
-            background: linear-gradient(to right, transparent, var(--gold), transparent);
-            margin: 50px 0;
-        }
-
-        /* Footer Animation */
-        .footer-logo {
-            text-align: center;
-            margin-top: 20px;
-            opacity: 0.5;
-            font-weight: bold;
-            color: var(--primary-green);
-        }
+        hr { border: 0; height: 1px; background: linear-gradient(to right, transparent, var(--gold), transparent); margin: 40px 0; }
+        .footer-logo { text-align: center; margin-top: 20px; opacity: 0.5; font-weight: bold; color: var(--primary-green); }
 
         @media (max-width: 600px) {
             .card { padding: 20px; }
@@ -184,55 +103,55 @@
 <body>
 
 <div class="container">
-    <!-- Header -->
     <div class="header">
         <i class="fa-solid fa-mosque"></i>
         <h1>Muslim Pulse</h1>
-    
+        <p class="update-date">Last Updated: July 2026</p>
     </div>
 
-    <!-- Main Card -->
     <div class="card">
-        
-        <!-- English Section -->
         <div class="lang-switch">
             <span class="lang-badge">English Version</span>
         </div>
 
         <h2><i class="fa-solid fa-shield-halved"></i> 1. Data Privacy</h2>
-        <p>Thank you for choosing <strong>Muslim Pulse</strong>. Your privacy is our priority. This app is designed to provide you with a secure spiritual experience without compromising your personal information.</p>
+        <p>Your privacy is our priority. This app provides a secure spiritual experience without compromising your personal information.</p>
 
         <h2><i class="fa-solid fa-user-slash"></i> 2. No Personal Data</h2>
-        <p>Muslim Pulse does <strong>NOT</strong> collect, store, or share any personal identity information such as names, phone numbers, or email addresses. No account creation is needed.</p>
+        <p>Muslim Pulse does <strong>NOT</strong> collect, store, or share any personal identity information. No account creation is needed.</p>
 
         <h2><i class="fa-solid fa-location-dot"></i> 3. Location & GPS</h2>
-        <p>We use GPS to calculate accurate prayer times and Qibla direction based on your current coordinates. This location data stays <strong>only on your device</strong> and is never uploaded to any server.</p>
+        <p>We use GPS to calculate accurate prayer times. This data stays <strong>only on your device</strong> and is never uploaded to any server.</p>
 
-        <h2><i class="fa-solid fa-rectangle-ad"></i> 4. Ad-Free Experience</h2>
-        <p>To maintain the sanctity of your prayers, this app is 100% <strong>Ad-free</strong> and does not use any third-party tracking software.</p>
+        <h2><i class="fa-solid fa-bell"></i> 4. Alarm & Notifications</h2>
+        <p>To provide the 24-minute Smart Athan service, the app requires 'Exact Alarm' and 'Full-screen intent' permissions. This is used solely to trigger the Athan sound on time.</p>
+
+        <h2><i class="fa-solid fa-rectangle-ad"></i> 5. Ad-Free & Tracking</h2>
+        <p>This app is 100% <strong>Ad-free</strong> and does not use any third-party tracking or data deletion requirements as we store no user data.</p>
 
         <hr>
 
-        <!-- Bangla Section -->
         <div class="lang-switch">
             <span class="lang-badge">বাংলা সংস্করণ</span>
         </div>
 
         <h2><i class="fa-solid fa-lock"></i> ১. ব্যক্তিগত তথ্য</h2>
-        <p>আপনার গোপনীয়তা আমাদের কাছে আমানত। মুসলিম পালস অ্যাপটি ব্যবহারকারীদের কোনো ব্যক্তিগত তথ্য (নাম, ইমেইল বা ফোন নম্বর) সংগ্রহ করে না।</p>
+        <p>মুসলিম পালস অ্যাপটি ব্যবহারকারীদের কোনো ব্যক্তিগত তথ্য (নাম, ইমেইল বা ফোন নম্বর) সংগ্রহ করে না।</p>
 
         <h2><i class="fa-solid fa-map-location-dot"></i> ২. লোকেশন পারমিশন</h2>
-        <p>সঠিক নামাজের সময় এবং কিবলা নির্ণয় করার জন্য ফোনের GPS ব্যবহার করা হয়। এই তথ্যটি শুধুমাত্র আপনার ফোনের ভেতরেই সীমাবদ্ধ থাকে, কোনো সার্ভারে পাঠানো হয় না।</p>
+        <p>সঠিক নামাজের সময় নির্ণয়ের জন্য GPS ব্যবহার করা হয়। এই তথ্যটি শুধুমাত্র আপনার ফোনের ভেতরেই সীমাবদ্ধ থাকে।</p>
 
-        <h2><i class="fa-solid fa-ban"></i> ৩. বিজ্ঞাপন মুক্ত</h2>
-        <p>ইবাদতের একাগ্রতা বজায় রাখতে মুসলিম পালস সম্পূর্ণ <strong>বিজ্ঞাপনমুক্ত</strong> রাখা হয়েছে। আমরা কোনো থার্ড-পার্টি কোম্পানির কাছে ডাটা শেয়ার করি না।</p>
+        <h2><i class="fa-solid fa-bell"></i> ৩. স্মার্ট আজান অ্যালার্ম</h2>
+        <p>সঠিক সময়ে আজান দেওয়ার জন্য অ্যাপটি 'Exact Alarm' পারমিশন ব্যবহার করে। ফোন লক থাকলেও যেন আজান শোনা যায়, সেজন্য এটি প্রয়োজনীয়।</p>
 
-        <!-- Contact Section -->
+        <h2><i class="fa-solid fa-ban"></i> ৪. বিজ্ঞাপন মুক্ত</h2>
+        <p>ইবাদতের একাগ্রতা বজায় রাখতে মুসলিম পালস সম্পূর্ণ <strong>বিজ্ঞাপনমুক্ত</strong> এবং কোনো থার্ড-পার্টি ট্র্যাকিং মুক্ত।</p>
+
         <div class="contact-box">
             <h3><i class="fa-solid fa-headset"></i> Contact & Support / যোগাযোগ</h3>
             <div class="contact-item">
                 <i class="fa-solid fa-user-ninja"></i>
-                <span><strong>Developer:</strong> MOHAMMAD ARIFIN RIAD</span>
+                <span><strong>Developer:</strong> MD ARIFIN RIAD</span>
             </div>
             <div class="contact-item">
                 <i class="fa-solid fa-envelope"></i>
@@ -244,9 +163,7 @@
             </div>
         </div>
 
-        <div class="footer-logo">
-            MUSLIM PULSE 
-        </div>
+        <div class="footer-logo">MUSLIM PULSE</div>
     </div>
 </div>
 
